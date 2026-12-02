@@ -2,15 +2,16 @@
 
  ## Description
 
- Describe what I'm going to make
+I want to use my first project I made this year, The aim trainer and put it into a first person 3d environment.
 
  ## Needs to have List
 
- - thing 1
- - thing 2
- - thing 3
+ - A gun that shoots
+ - Targets
+ - 3d-environment
 
  ## Nice to Have List
 
- - other thing
- - yet another thing
+ - changable guns
+ - sound effects
+ - sensitivity changer
