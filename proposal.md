@@ -6,7 +6,7 @@ I want to use my first project I made this year, The aim trainer and put it into
 
  ## Needs to have List
 
- - Start screen and screen at start and end of every round (should have gun look changer, target color changer, and sensitivity changer in it, if added).
+ - Start screen and end screen at start and end of every round (should have gun look changer, target color changer, and sensitivity changer in it, if added).
  - User can choose betweem difficulty levels which shortens or extends the time atrgets are on screen and the distance the can spawn at from the user. This should be choosable on start screen aswell.
  - 3d-environment that is a plain futuristic grid pattern in the back and is simple without many structures.
  - A gun that shoots and has a recoil animation.
